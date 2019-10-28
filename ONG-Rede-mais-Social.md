@@ -63,7 +63,7 @@
 
 ### 3.1.5 Fluxo alternativo 4:
 
-https://github.com/mavasc/Teste/blob/master/FluxoAlternativosol_Passo11.png
+![](https://github.com/mavasc/Teste/blob/master/FluxoAlternativosol_Passo11.png)
 
 ## 3.2 Aprova afiliação:
 
@@ -73,11 +73,11 @@ https://github.com/mavasc/Teste/blob/master/FluxoAlternativosol_Passo11.png
 
 ### 3.2.2 Fluxo alternativo 1:
 
-![]https://github.com/mavasc/Teste/blob/master/FluxoAlternativoapv_Passo2.png)
+![](https://github.com/mavasc/Teste/blob/master/FluxoAlternativoapv_Passo2.png)
 
 ### 3.2.3 Fluxo alternativo 2:
 
-![]https://github.com/mavasc/Teste/blob/master/FluxoAlternativoapv_Passo5.png)
+![](https://github.com/mavasc/Teste/blob/master/FluxoAlternativoapv_Passo5.png)
 
 ### 3.2.4 Fluxo alternativo 3:
 
