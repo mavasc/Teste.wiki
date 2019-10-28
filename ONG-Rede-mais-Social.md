@@ -69,3 +69,5 @@
 ### 3.2.3 Fluxo alternativo 2:
 
 ### 3.2.4 Fluxo alternativo 3:
+
+# 4 - Diagrama de classe de projeto:
