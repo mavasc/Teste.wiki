@@ -39,5 +39,4 @@
 
 ![](https://github.com/mavasc/Teste/blob/master/diagrama.sol.afi.png)
 ## 2.2 Aprova afiliação:
-
-![]https://github.com/mavasc/Teste/blob/master/aprova.png)
+![](https://github.com/mavasc/Teste/blob/master/aprova.png)
