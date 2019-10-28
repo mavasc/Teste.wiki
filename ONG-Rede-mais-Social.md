@@ -1,23 +1,23 @@
 # 1 - PROTÓTIPOS DE TELA DO SISTEMA
 
-## 1.1 Solicitar afiliação -
+## 1.1 Solicitar afiliação:
 
 
 
-### Formulário de cadastro para afiliação -
+### Formulário de cadastro para afiliação:
 
 
-### Perfil de cadastro -
+### Perfil de cadastro:
 
 
-### Termos de aceite -
+### Termos de aceite:
 
-### Envio de email -
+### Envio de email:
 
-## 1.2 Aprovar afiliação -
+## 1.2 Aprovar afiliação:
 
-### Selecionar candidato -
+### Selecionar candidato:
 
-### Analisar candidato -
+### Analisar candidato:
 
-### Aprovar candidato -
+### Aprovar candidato:
