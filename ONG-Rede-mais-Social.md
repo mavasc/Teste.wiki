@@ -40,3 +40,32 @@
 ![](https://github.com/mavasc/Teste/blob/master/diagrama.sol.afi.png)
 ## 2.2 Aprova afiliação:
 ![](https://github.com/mavasc/Teste/blob/master/aprova.png)
+
+# 3 - DIAGRAMAS DE SEQUÊNCIA:
+
+## 3.1 Solicita afiliação:
+
+
+### 3.1.1 Fluxo principal:
+
+
+### 3.1.2 Fluxo alternativo 1:
+
+### 3.1.3 Fluxo alternativo 2:
+
+### 3.1.4 Fluxo alternativo 3:
+
+### 3.1.5 Fluxo alternativo 4:
+
+### 3.1.6 Fluxo alternativo 5:
+
+## 3.2 Aprova afiliação:
+
+### 3.2.1 Fluxo principal:
+
+
+### 3.2.2 Fluxo alternativo 1:
+
+### 3.2.3 Fluxo alternativo 2:
+
+### 3.2.4 Fluxo alternativo 3:
