@@ -2,7 +2,7 @@
 
 ## 1.1 Solicitar afiliação:
 
-
+![](https://github.com/mavasc/Teste/blob/master/paginap.PNG)
 
 ### Formulário de cadastro para afiliação:
 
