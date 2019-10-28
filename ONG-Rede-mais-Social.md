@@ -85,4 +85,3 @@
 
 # 4 - Diagrama de classe de projeto:
 
-![](https://github.com/mavasc/Teste/blob/master/Diagrama_Classes.png)
