@@ -38,7 +38,7 @@
 # 2 - DIAGRAMAS DE CLASSE DE DOMÍNIO:
 
 ## 2.1 Solicita afiliação:
-https://github.com/mavasc/Teste/blob/master/solicita.png
+![](https://github.com/mavasc/Teste/blob/master/solicita.png)
 
 ## 2.2 Aprova afiliação:
 ![](https://github.com/mavasc/Teste/blob/master/a0o0.png)
@@ -71,7 +71,7 @@ https://github.com/mavasc/Teste/blob/master/solicita.png
 
 ### 3.2.1 Fluxo principal:
 
-![]https://github.com/mavasc/Teste/blob/master/salvarimagem.png
+![](https://github.com/mavasc/Teste/blob/master/salvarimagem.png)
 
 ### 3.2.2 Fluxo alternativo 1:
 
@@ -84,7 +84,3 @@ https://github.com/mavasc/Teste/blob/master/solicita.png
 ### 3.2.4 Fluxo alternativo 3:
 
 ![](https://github.com/mavasc/Teste/blob/master/FluxoAlternativoapv_Passo9.png)
-
-# 4 - Diagrama de classe de projeto:
-
-![](https://github.com/mavasc/Teste/blob/master/Diagrama_Classes.png)
