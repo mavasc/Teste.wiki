@@ -38,10 +38,10 @@
 # 2 - DIAGRAMAS DE CLASSE DE DOMÍNIO:
 
 ## 2.1 Solicita afiliação:
+https://github.com/mavasc/Teste/blob/master/solicita.png
 
-![](https://github.com/mavasc/Teste/blob/master/diagrama.sol.afi.png)
 ## 2.2 Aprova afiliação:
-![](https://github.com/mavasc/Teste/blob/master/aprova.png)
+![](https://github.com/mavasc/Teste/blob/master/a0o0.png)
 
 # 3 - DIAGRAMAS DE SEQUÊNCIA:
 
@@ -49,7 +49,7 @@
 
 ### 3.1.1 Fluxo principal:
 
-![](https://github.com/mavasc/Teste/blob/master/FluxoPrincipal_sol.png)
+![](https://github.com/mavasc/Teste/blob/master/solicitaclasse.png)
 
 ### 3.1.2 Fluxo alternativo 1:
 
@@ -71,7 +71,7 @@
 
 ### 3.2.1 Fluxo principal:
 
-![](https://github.com/mavasc/Teste/blob/master/FluxoPrincipalapv.PNG)
+![]https://github.com/mavasc/Teste/blob/master/salvarimagem.png
 
 ### 3.2.2 Fluxo alternativo 1:
 
